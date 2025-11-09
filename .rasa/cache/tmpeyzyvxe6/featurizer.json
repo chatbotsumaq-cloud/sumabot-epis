@@ -1,0 +1,57 @@
+{
+  "type": "MaxHistoryTrackerFeaturizer",
+  "state_featurizer": {
+    "action_texts": [],
+    "entity_tag_specs": [],
+    "feature_states": {
+      "intent": {
+        "afirmar": 0,
+        "agradecer": 1,
+        "back": 2,
+        "consulta_contactos": 3,
+        "consulta_horarios": 4,
+        "consulta_matricula": 5,
+        "consulta_requisitos_titulacion": 6,
+        "consulta_silabo": 7,
+        "consulta_tramites": 8,
+        "despedir": 9,
+        "negar": 10,
+        "nlu_fallback": 11,
+        "out_of_scope": 12,
+        "restart": 13,
+        "saludar": 14,
+        "session_start": 15
+      },
+      "action_name": {
+        "action_listen": 0,
+        "action_restart": 1,
+        "action_session_start": 2,
+        "action_default_fallback": 3,
+        "action_deactivate_loop": 4,
+        "action_revert_fallback_events": 5,
+        "action_default_ask_affirmation": 6,
+        "action_default_ask_rephrase": 7,
+        "action_two_stage_fallback": 8,
+        "action_unlikely_intent": 9,
+        "action_back": 10,
+        "...": 11,
+        "action_extract_slots": 12,
+        "action_respuesta_inteligente": 13,
+        "action_saludo_inteligente": 14,
+        "utter_agradecer": 15,
+        "utter_default": 16,
+        "utter_despedir": 17,
+        "utter_info_contactos": 18,
+        "utter_info_horarios": 19,
+        "utter_info_matricula": 20,
+        "utter_info_requisitos_titulacion": 21,
+        "utter_saludar": 22
+      },
+      "entities": {},
+      "slots": {},
+      "active_loop": {}
+    }
+  },
+  "remove_duplicates": true,
+  "max_history": 5
+}

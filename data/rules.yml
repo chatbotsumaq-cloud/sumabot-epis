@@ -1,0 +1,42 @@
+version: "3.1"
+
+rules:
+- rule: Siempre saludar
+  steps:
+  - intent: saludar
+  - action: action_saludo_inteligente
+
+- rule: Siempre despedir
+  steps:
+  - intent: despedir
+  - action: utter_despedir
+
+- rule: Siempre agradecer
+  steps:
+  - intent: agradecer
+  - action: utter_agradecer
+
+- rule: Responder consulta matrícula
+  steps:
+  - intent: consulta_matricula
+  - action: utter_info_matricula
+
+- rule: Responder consulta horarios
+  steps:
+  - intent: consulta_horarios
+  - action: utter_info_horarios
+
+- rule: Responder consulta titulación
+  steps:
+  - intent: consulta_requisitos_titulacion
+  - action: utter_info_requisitos_titulacion
+
+- rule: Responder consulta contactos
+  steps:
+  - intent: consulta_contactos
+  - action: utter_info_contactos
+
+- rule: Cuando no entiende, usar IA
+  steps:
+  - intent: nlu_fallback
+  - action: action_respuesta_inteligente

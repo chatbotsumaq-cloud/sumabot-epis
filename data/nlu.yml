@@ -1,0 +1,118 @@
+version: "3.1"
+
+nlu:
+- intent: saludar
+  examples: |
+    - hola
+    - buenos días
+    - buenas tardes
+    - buenas noches
+    - qué tal
+    - hey
+    - hola sumabot
+    - buenas
+    - saludos
+    - holi
+
+- intent: despedir
+  examples: |
+    - adiós
+    - chau
+    - hasta luego
+    - nos vemos
+    - bye
+    - me voy
+    - hasta pronto
+    - gracias adiós
+
+- intent: agradecer
+  examples: |
+    - gracias
+    - muchas gracias
+    - te agradezco
+    - gracias por la ayuda
+    - muy amable
+    - excelente
+    - perfecto gracias
+    - ok gracias
+
+- intent: afirmar
+  examples: |
+    - sí
+    - si
+    - claro
+    - por supuesto
+    - exacto
+    - correcto
+    - afirmativo
+    - ok
+    - vale
+
+- intent: negar
+  examples: |
+    - no
+    - nop
+    - para nada
+    - negativo
+    - no gracias
+    - no quiero
+
+- intent: consulta_matricula
+  examples: |
+    - cómo me matriculo
+    - cuándo es la matrícula
+    - quiero matricularme
+    - proceso de matrícula
+    - qué necesito para matricularme
+    - fechas de matrícula
+    - matrícula en línea
+    - no puedo matricularme
+    - ayuda con la matrícula
+    - dónde me matriculo
+    - requisitos para matricularme
+    - tengo problemas con mi matrícula
+    - cuánto cuesta la matrícula
+    - matrícula
+    - info sobre matrícula
+    - como hago mi matricula
+
+- intent: consulta_horarios
+  examples: |
+    - cuál es mi horario
+    - horarios de clases
+    - a qué hora tengo clase
+    - horario del semestre
+    - dónde veo mis horarios
+    - horario
+    - mi horario
+    - horarios
+    - ver horarios
+    - necesito mi horario
+
+- intent: consulta_requisitos_titulacion
+  examples: |
+    - cómo me titulo
+    - requisitos para titularme
+    - qué necesito para obtener mi título
+    - proceso de titulación
+    - cuánto cuesta titularme
+    - documentos para titulación
+    - pasos para titular
+    - modalidades de titulación
+    - tesis para titular
+    - trabajo de investigación
+    - titulación
+    - obtener título
+    - graduarme
+
+- intent: consulta_contactos
+  examples: |
+    - cuál es el teléfono de la epis
+    - email de la escuela
+    - cómo contacto con la epis
+    - teléfono
+    - correo
+    - contacto
+    - dirección de la epis
+    - dónde queda la epis
+    - horario de atención

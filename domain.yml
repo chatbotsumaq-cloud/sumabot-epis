@@ -1,0 +1,105 @@
+version: "3.1"
+
+# Intenciones que el bot puede reconocer
+intents:
+  - saludar
+  - despedir
+  - afirmar
+  - negar
+  - agradecer
+  - consulta_matricula
+  - consulta_horarios
+  - consulta_requisitos_titulacion
+  - consulta_tramites
+  - consulta_contactos
+  - consulta_silabo
+
+# Respuestas del bot
+responses:
+  utter_saludar:
+    - text: "¡Hola! 👋 Soy Sumabot, tu asistente virtual de la EPIS-UNAJMA. ¿En qué puedo ayudarte?"
+  
+  utter_despedir:
+    - text: "¡Hasta pronto! 😊 Cualquier duda, aquí estaré."
+  
+  utter_agradecer:
+    - text: "¡De nada! Es un placer ayudarte. 🤗"
+  
+  utter_info_matricula:
+    - text: |
+        📋 **Información sobre Matrícula:**
+        
+        ✅ **Requisitos:**
+        - No tener deudas con la universidad
+        - Estar al día con tus pagos
+        - Tener tu usuario y contraseña del sistema
+        
+        ✅ **Proceso:**
+        1. Ingresa al sistema de matrícula en línea
+        2. Selecciona tus cursos
+        3. Confirma tu matrícula
+        
+        📅 **Fechas:** Consulta el calendario académico
+        📞 **Ayuda:** Secretaría Académica - epis@unajma.edu.pe
+  
+  utter_info_horarios:
+    - text: |
+        🕐 **Horarios de Clase:**
+        
+        Puedes ver tus horarios en:
+        1. Sistema académico en línea
+        2. Tablero de anuncios de la EPIS
+        3. Grupo oficial de tu ciclo
+        
+        📞 Para más información: epis@unajma.edu.pe
+  
+  utter_info_requisitos_titulacion:
+    - text: |
+        🎓 **Requisitos para Titulación:**
+        
+        ✅ Haber aprobado TODOS los cursos
+        ✅ No tener deudas con la universidad
+        ✅ Presentar trabajo de investigación o tesis
+        ✅ Aprobar la sustentación
+        ✅ Pago de derechos de titulación
+        
+        📝 **Modalidades:**
+        - Tesis
+        - Trabajo de suficiencia profesional
+        - Examen de suficiencia
+        
+        📞 Más información: Secretaría Académica EPIS
+  
+  utter_info_contactos:
+    - text: |
+        📞 **Contactos EPIS - UNAJMA:**
+        
+        📧 Email: epis@unajma.edu.pe
+        📱 Teléfono: [Insertar número]
+        🏢 Dirección: [Insertar dirección]
+        
+        🕐 Horario de atención:
+        Lunes a Viernes: 8:00 AM - 4:00 PM
+
+  utter_default:
+    - text: "Disculpa, no entendí tu consulta. 🤔 ¿Podrías reformularla? O elige una opción:"
+      buttons:
+        - title: "📋 Matrícula"
+          payload: '/consulta_matricula'
+        - title: "🕐 Horarios"
+          payload: '/consulta_horarios'
+        - title: "🎓 Titulación"
+          payload: '/consulta_requisitos_titulacion'
+        - title: "📞 Contactos"
+          payload: '/consulta_contactos'
+
+# Configuración de sesión
+session_config:
+  session_expiration_time: 60
+  carry_over_slots_to_new_session: true
+
+# Al final del archivo domain.yml, agrega:
+
+actions:
+  - action_respuesta_inteligente
+  - action_saludo_inteligente

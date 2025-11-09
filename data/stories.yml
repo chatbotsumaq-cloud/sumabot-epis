@@ -1,0 +1,44 @@
+version: "3.1"
+
+stories:
+- story: conversacion completa de matricula
+  steps:
+  - intent: saludar
+  - action: action_saludo_inteligente
+  - intent: consulta_matricula
+  - action: utter_info_matricula
+  - intent: agradecer
+  - action: utter_agradecer
+  - intent: despedir
+  - action: utter_despedir
+
+- story: consulta directa matrícula
+  steps:
+  - intent: consulta_matricula
+  - action: utter_info_matricula
+
+- story: consulta directa horarios
+  steps:
+  - intent: consulta_horarios
+  - action: utter_info_horarios
+
+- story: consulta directa titulacion
+  steps:
+  - intent: consulta_requisitos_titulacion
+  - action: utter_info_requisitos_titulacion
+
+- story: consulta directa contactos
+  steps:
+  - intent: consulta_contactos
+  - action: utter_info_contactos
+
+- story: saludo y varias consultas
+  steps:
+  - intent: saludar
+  - action: action_saludo_inteligente
+  - intent: consulta_matricula
+  - action: utter_info_matricula
+  - intent: consulta_horarios
+  - action: utter_info_horarios
+  - intent: despedir
+  - action: utter_despedir

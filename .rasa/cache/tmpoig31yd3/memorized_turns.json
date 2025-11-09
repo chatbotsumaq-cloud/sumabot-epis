@@ -1,0 +1,23 @@
+{
+  "lookup": {
+    "eJyLrq6NBQAEOAGx": "action_listen",
+    "eJyLrq7VUaguKEoti09MLsnMz7NSqIYw4vMSc1OtFKCcnMziktQ8oNrS4tQioJrMPCC3xEqhODGnNCWxqLY2FgAiGxxa": "utter_saludar",
+    "eJyLrq7VUaguKEoti09MLsnMz7NSqIYw4vMSc1OtFKCcnMziktQ8oNrS4tQioJrMPCC3xEqhODGnNCWxqJaAKaUlJalF8TDFuE2JBQCOKTcW": "action_listen",
+    "eJydjksKgDAMBa/SA3iCXkUkhJpFoY2Sj5vSu1tQ1wV3b2AY3tr6EtopdAEmywfH0J4BjJVieKFkNeLhupIMJ/NAi0Gx+I7SJxU3I4FP/luZfEkHqxdDqGiSkxfsfbsB5TZWXQ==": "utter_info_matricula",
+    "eJydjkEKgDAMBL/SB/iCfkWkhBohUFNJEy+lf7eggjfF2y7MDjvWNri6Ce4BolJm7+oZAsOK3l0lUVHkzlpB6Qxxr+pdgWQzSHuxmCpKuOG/lpcvMXOxpBBWUKFoCb7dIl7yY/PJOx1wWXiY": "action_listen",
+    "eJyLrq7VUaguKEoti09MLsnMz7NSqIYw4vMSc1OtFKCcnMziktQ8oNrS4tQioJrMPCC3xEohOT+vuDSnJDEeyCgBqs0vrq2NBQB1WiEE": "utter_info_contactos",
+    "eJyNjEEKgDAMBL+SB/iCfkUklBIhoIk0qZfSvxvQgze9zcDszn1M0I9KJ+birJKg34CSd0rwyMbmJNE2oxoNS6gnKCrWNs8Y4NGqjY/D5k4VWVZ9bX79LheqikNX": "action_listen",
+    "eJyLrq7VUaguKEoti09MLsnMz7NSqIYw4vMSc1OtFKCcnMziktQ8oNrS4tQioJrMPCC3xEohL6c0Pi0xJycpMTm7tjYWALS1Hkw=": "action_respuesta_inteligente",
+    "eJyNzMEJgDAMheFVOoATdBWREkuUYIylSb2U7m5F73p7Pzy+sbbB1ZTxDBCNDvGuPiMI7OjdG0xqKP1bFHP/kPQ074RLWIB5hri1f1RGTQXVINwI09oh/JKnC4DIQSs=": "action_listen",
+    "eJytj1EKAjEMRK/SA3iCXkWkDN2sBLqppMn+lL27BRX86yL+ZWDm8XLtxyX0h9KekI2rxNBfRxJsFMM7FG5GMrreSEeHZUSLoaH4Aj0mFDcjTZ/yr5SJS67SvBjSBlPOXnBOi2WtX5s/cCeiuCsWyjQevj0BOa2T8w==": "utter_agradecer",
+    "eJytkFEKAjEMRK/SA3iCXkWkDN0ogW4qaeJP2btbUNEvu4h/GXjzGHLs2yH0q9ItIRtXiaE/jiRYKYZnKNyMZLDeSAfDMqLF0FB8gW4Ti5uRphf8q2WyJVdpXgxphSlnL9g3i+VcPzp/8E6G4qJYKNPOt73xb6bTHRZTsBM=": "action_listen",
+    "eJytkEsKAjEMQK/SA3iCXkWkhDZKoJMO+bgpc3cLKs6uw+AugZfHI9e+XUJfBZ8JslHjGPp7SAwLxvBZKqkhD9YVZTDEY7UYFKoXkG1icTOU9IXPWiYtubF6NUgLmFD2CseyiO9td/MH7yQUHgIFMx582w8/b5oUFdQVCw3N7QWwhcsg": "utter_despedir",
+    "eJytkEsKAyEMQK/iAXoCr1KKBE1LwIlDEruRuXuFfqarKkN3Cbw8Hjm37eTaKngPEI0Ke9eeQ2BY0LvXkkkNubNVUTpD3FfzTiHXBLINLNUMJbzho5ZBSyysNRuEBUwo1gxzWcTX8nXzB+8gFG4CCSNOvm3Hj5sGRQl1xUSTQR/6h+fyALY+5qQ=": "action_listen",
+    "eJyLrq7VUaguKEoti09MLsnMz7NSqIYw4vMSc1OtFKCcnMziktQ8oNrS4tQioJrMPCC3xEohOT+vuDSnJDE+I78osSgzv7i2NhYAVKkgnQ==": "utter_info_horarios",
+    "eJyNjEEKgDAMBL/SB/iCfkUkhBIxUBNJUy+lf7eg4FFvOzA7c+tTaIfRCZicVWJo9wDBnWJ4IHNxkuHWQjYcloEeQ1IpNTvCpobGWvpHr7qTAcuq7+VPdbkA4PJCIg==": "action_listen",
+    "eJwti8EJwDAIAFdxgE6QVUoRCT6E1LRR+wnZvUL7u4O7fa4N5jX4QaouXQvMD1Dp5AK/NDFnzTaMRzaiqV6gdrVoTjj4DjHxbuji0ajmttbxAiO7Jik=": "utter_info_requisitos_titulacion",
+    "eJyVjcEJxDAMBFtxAanArRyHMEYHAkdOrNV9jHuPIfmGkN8O7Ox++lhC3xr/KWVI1Rj6GUjTyjFcUMTAOrtu3GZHdCJiyFXNCxI13l1MUI0g8JLy1MbDuAPcSPRXb/zXf98DfmxSxg==": "action_listen",
+    "eJytj0sKwzAMRK/iA+QEvkooQjhqEbhyq082xnevIdmWbLKbgXkzzNrHkvpHaQcszk1y6ocAwTfldJrK5iQzG0Y6MyzTek6liUV1BKVvsLE3A2ePimVi46I83EmB5dn+8DfvXZzBl+JGhXSMxw+kC24h": "utter_agradecer",
+    "eJytj0sKwzAMRK/iA/QEvkooQjhqEThyq083JnevoYWummSR3Qy8GY2mvl5Sfyi9AItzk5z6R4DgQjl9TWVzksGGkQ6GZVjPqTSxqI6g9Aw29mbg7FGxjNi6Ux7upMBya3/yJ9/beQbvijMV0mO7f/hW0/UNkViKQQ==": "action_listen"
+  }
+}
